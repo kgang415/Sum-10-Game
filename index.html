@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum 10 Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="lobby-screen">
+        <h1>Sum 10 Game</h1>
+        <div id="last-score-container" class="hidden">
+            <h2>최종 점수</h2>
+            <p id="last-score">0</p>
+        </div>
+        <button id="start-button">시작하기</button>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <div class="game-container">
+            <header class="game-header">
+                <div class="score-container">
+                    <h2>점수</h2>
+                    <p id="score">0</p>
+                </div>
+                <div class="timer-container">
+                    <h2>남은 시간</h2>
+                    <p id="timer">120</p>
+                </div>
+            </header>
+            <div id="game-board"></div>
+            <div id="selection-box"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <audio id="score-sound" src="score.mp3" preload="auto"></audio>
+</body>
+</html>

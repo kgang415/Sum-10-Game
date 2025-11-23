@@ -1,0 +1,182 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+}
+
+.game-container {
+    width: 95%;
+    max-width: 850px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.score-container, .timer-container {
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    margin: 0 0 5px 0;
+    color: #555;
+    font-size: 1rem;
+}
+
+#score, #timer {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 5px;
+    padding: 10px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+.block {
+    width: 40px;
+    height: 40px;
+    background-color: #4dabf7;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none; /* Prevents text selection on drag */
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.block:hover {
+    background-color: #3b9eff;
+}
+
+.block.selected {
+    background-color: #fa5252;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(250, 82, 82, 0.5);
+}
+
+.end-game-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#restart-button {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+#restart-button:hover {
+    background-color: #1865c9;
+}
+
+#selection-box {
+    border: 1px solid #007bff;
+    background-color: rgba(0, 123, 255, 0.2);
+    position: absolute;
+    display: none; /* Initially hidden */
+    z-index: 100;
+}
+
+.block.cleared {
+    background-color: transparent;
+    box-shadow: none;
+    cursor: default;
+    transform: none;
+}
+
+.block.cleared:hover {
+    background-color: transparent;
+}
+
+.block.highlighted {
+    border: 2px solid #0056b3; /* Darker blue border */
+    box-sizing: border-box; /* Ensure border doesn't push elements around */
+}
+
+#lobby-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+#lobby-screen h1 {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#start-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#start-button:hover {
+    background-color: #218838;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#last-score-container {
+    background-color: #fff;
+    padding: 15px 30px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#last-score-container h2 {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+#last-score {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
